@@ -35,86 +35,26 @@ Hey! I'm **Jayvir Shah**, a developer from India. I enjoy exploring technology b
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="100%" valign="top">
       <h3>📱 Pocode</h3>
       <p><b>A coding workspace in your pocket.</b></p>
       <p>An Android-focused code editor and terminal experience, bringing a more flexible coding workflow to mobile.</p>
       <a href="https://github.com/jayvirbhaii/Pocode">View Pocode repository →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎮 RetroPlay</h3>
-      <p><b>Retro games, right in the browser.</b></p>
-      <p>A web-based retro gaming project focused on a game library and emulator-powered play experiences.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⚡ ARISE</h3>
-      <p><b>Make habits feel like quests.</b></p>
-      <p>A gamified habit-tracking project built around XP, streaks, quests, achievements and progression.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🖥️ NODECORE</h3>
-      <p><b>Self-hosted Android device management.</b></p>
-      <p>A private device-fleet project exploring connectivity, registration, monitoring and centralized control.</p>
     </td>
   </tr>
 </table>
 
 ---
 
-## 📱 Pocode — a closer look
-
-<p align="center">
-  <img src="assets/pocode-preview.jpg" width="320" alt="Pocode running on Android, showing its code editor and HTML source" />
-</p>
-
-<p align="center">
-  <i>A real screenshot of Pocode running on Android.</i>
-</p>
-
-<p align="center">
-  <a href="https://github.com/jayvirbhaii/Pocode">
-    <img src="https://img.shields.io/badge/Explore-Pocode-292536?style=for-the-badge&logo=github&logoColor=F4B7C5" alt="Explore Pocode" />
-  </a>
-</p>
-
 ---
 
 ## 🧰 Tools & technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,nodejs,python,firebase,fastapi,git,github,linux,bash&theme=dark" alt="Technologies and tools" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/Termux-222222?style=flat-square&logo=linux&logoColor=white" alt="Termux" />
-  <img src="https://img.shields.io/badge/Acode-303030?style=flat-square&logo=android&logoColor=white" alt="Acode" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,linux&theme=dark" alt="HTML, CSS, JavaScript, Git, GitHub and Linux" />
 </p>
 
 ---
-
-## 📊 GitHub at a glance
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=jayvirbhai&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&title_color=E9A7B5&icon_color=E9A7B5" alt="Jayvir's GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jayvirbhai&layout=compact&theme=tokyonight&hide_border=true&title_color=E9A7B5" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img width="72%" src="https://streak-stats.demolab.com?user=jayvirbhai&theme=tokyonight&hide_border=true&ring=E9A7B5&fire=E9A7B5&currStreakLabel=E9A7B5" alt="GitHub contribution streak" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fjayvirbhai&query=%24.public_repos&label=PUBLIC%20REPOSITORIES&logo=github&style=for-the-badge&color=8E789E" alt="Public repositories" />
-  <img src="https://img.shields.io/github/stars/jayvirbhai?affiliations=OWNER&style=for-the-badge&label=STARS&color=C17C91" alt="Stars" />
-  <img src="https://img.shields.io/github/followers/jayvirbhai?style=for-the-badge&label=FOLLOWERS&color=8E789E" alt="Followers" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/jayvirbhai?tab=repositories">Browse all my repositories →</a>
-</p>
 
 ---
 
